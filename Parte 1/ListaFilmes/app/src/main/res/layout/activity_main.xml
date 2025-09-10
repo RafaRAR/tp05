@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/editText_titulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite o título do filme"
+        android:minHeight="48dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Seção de Gêneros -->
+    <TextView
+        android:id="@+id/textViewGenreLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Gênero:"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editText_titulo" />
+
+    <LinearLayout
+        android:id="@+id/linearLayoutGenres"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewGenreLabel">
+
+        <CheckBox
+            android:id="@+id/checkBoxAction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ação" />
+
+        <CheckBox
+            android:id="@+id/checkBoxComedy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Comédia" />
+
+        <CheckBox
+            android:id="@+id/checkBoxDrama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Drama" />
+        <!-- Adicione mais CheckBoxes aqui se necessário -->
+    </LinearLayout>
+
+    <!-- Seção de Avaliação -->
+    <TextView
+        android:id="@+id/textViewRatingLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Avaliação:"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayoutGenres" />
+
+    <SeekBar
+        android:id="@+id/seekBarRating"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:max="10"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewRatingLabel" />
+
+    <TextView
+        android:id="@+id/textViewRatingValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="0/10"
+        app:layout_constraintStart_toStartOf="@+id/seekBarRating"
+        app:layout_constraintEnd_toEndOf="@+id/seekBarRating"
+        app:layout_constraintTop_toBottomOf="@+id/seekBarRating" />
+
+    <!-- Botões na parte inferior -->
+    <Button
+        android:id="@+id/button_listar_filmes"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Listar Filmes"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/button_adicionar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Adicionar Filme"
+        app:layout_constraintBottom_toTopOf="@+id/button_listar_filmes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editText_descricao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite a descrição da tarefa"
+        android:minHeight="48dp"
+        app:layout_constraintBottom_toTopOf="@id/button_adicionar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.733" />
+
+    <EditText
+        android:id="@+id/editText_tarefa"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Digite o título da tarefa"
+        android:minHeight="48dp"
+        app:layout_constraintBottom_toTopOf="@id/button_adicionar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/button_adicionar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#E62626"
+        android:text="Adicionar Tarefa"
+        app:layout_constraintBottom_toTopOf="@+id/button_listar_tarefas"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editText_tarefa" />
+
+    <Button
+        android:id="@+id/button_listar_tarefas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#E42626"
+        android:text="Listar Tarefas"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button_adicionar" />
+</androidx.constraintlayout.widget.ConstraintLayout>
